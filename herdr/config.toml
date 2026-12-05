@@ -101,3 +101,6 @@ key = "prefix+ctrl+f"
 type = "plugin_action"
 command = "chmarax.herdr-nvim.pick-file"
 description = "Find file for Neovim sidebar"
+
+[experimental]
+switch_ascii_input_source_in_prefix = true
