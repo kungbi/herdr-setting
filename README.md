@@ -4,7 +4,7 @@ My personal Herdr setup, including a Dracula theme, custom keybindings, and the 
 
 - `herdr/config.toml` — theme, UI preferences, and keybindings.
 - `herdr/plugins.txt` — external plugins and pinned refs.
-- [`plugins/agent-picker/`](plugins/agent-picker/README.md) — a keyboard-driven agent picker.
+- `prefix+g` opens [Herdr Agent Picker](https://github.com/kungbi/herdr-agent-picker). Install it separately to use this shortcut.
 
 This is a personal configuration backup, not a general-purpose setup guide. Adjust it to your own environment before using it.
 
