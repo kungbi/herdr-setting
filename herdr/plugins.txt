@@ -1,6 +1,6 @@
 # GitHub repository and pinned ref. Agent Picker needs a Rust build before linking.
 # Ovis is optional and is skipped by the default install loop in README.md.
-kungbi/herdr-agent-picker dca38367e65134892bf1ccc0ad538b446465238b
+kungbi/herdr-agent-picker aff7887846744f3d2a0575fe2a2bd1692a078352
 plannotator/herdr-annotate c5e565e9bdbb52d152ad15169f38ed8bae31b610
 ChmaraX/herdr-nvim 3ca867153baad10d658f731ad8dcdd1d4a1fc1c2
 devswha/herdr-web-ui 818c461710e3765f5ef2c4dd4dbc119deab0b015
